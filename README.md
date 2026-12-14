@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/AshiAwasthi12/PythoN/tree/master/0066-plus-one) |
 | [0349-intersection-of-two-arrays](https://github.com/AshiAwasthi12/PythoN/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/AshiAwasthi12/PythoN/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
