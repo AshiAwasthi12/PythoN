@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/AshiAwasthi12/PythoN/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0977-squares-of-a-sorted-array) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,4 +45,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/AshiAwasthi12/PythoN/tree/master/0344-reverse-string) |
 | [1108-defanging-an-ip-address](https://github.com/AshiAwasthi12/PythoN/tree/master/1108-defanging-an-ip-address) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 <!---LeetCode Topics End-->
