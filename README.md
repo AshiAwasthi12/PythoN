@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0977-squares-of-a-sorted-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1816-truncate-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1816-truncate-sentence) |
 ## Hash Table
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/AshiAwasthi12/PythoN/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/AshiAwasthi12/PythoN/tree/master/1108-defanging-an-ip-address) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1816-truncate-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1859-sorting-the-sentence) |
 | [2129-capitalize-the-title](https://github.com/AshiAwasthi12/PythoN/tree/master/2129-capitalize-the-title) |
 ## Bubble Sort
