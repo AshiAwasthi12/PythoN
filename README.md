@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0977-squares-of-a-sorted-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1816-truncate-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1816-truncate-sentence) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/AshiAwasthi12/PythoN/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1816-truncate-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1859-sorting-the-sentence) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/AshiAwasthi12/PythoN/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2129-capitalize-the-title](https://github.com/AshiAwasthi12/PythoN/tree/master/2129-capitalize-the-title) |
 ## Bubble Sort
 |  |
