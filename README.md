@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/AshiAwasthi12/PythoN/tree/master/0066-plus-one) |
+| [1903-largest-odd-number-in-string](https://github.com/AshiAwasthi12/PythoN/tree/master/1903-largest-odd-number-in-string) |
 ## String
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1704-determine-if-string-halves-are-alike](https://github.com/AshiAwasthi12/PythoN/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1816-truncate-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1859-sorting-the-sentence) |
+| [1903-largest-odd-number-in-string](https://github.com/AshiAwasthi12/PythoN/tree/master/1903-largest-odd-number-in-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AshiAwasthi12/PythoN/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2129-capitalize-the-title](https://github.com/AshiAwasthi12/PythoN/tree/master/2129-capitalize-the-title) |
 ## Bubble Sort
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AshiAwasthi12/PythoN/tree/master/0014-longest-common-prefix) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/AshiAwasthi12/PythoN/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
