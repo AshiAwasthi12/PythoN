@@ -8,6 +8,5 @@ class Solution:
         a.extend(word2[len(word1):])
         b="".join(a)
         return b
-
         
         
