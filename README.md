@@ -92,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/AshiAwasthi12/PythoN/tree/master/1903-largest-odd-number-in-string) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/AshiAwasthi12/PythoN/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
