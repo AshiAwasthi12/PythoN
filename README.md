@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/AshiAwasthi12/PythoN/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/AshiAwasthi12/PythoN/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AshiAwasthi12/PythoN/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 ## Two Pointers
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/AshiAwasthi12/PythoN/tree/master/1859-sorting-the-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/AshiAwasthi12/PythoN/tree/master/1903-largest-odd-number-in-string) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AshiAwasthi12/PythoN/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2129-capitalize-the-title](https://github.com/AshiAwasthi12/PythoN/tree/master/2129-capitalize-the-title) |
 ## Bubble Sort
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/AshiAwasthi12/PythoN/tree/master/0387-first-unique-character-in-a-string) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/AshiAwasthi12/PythoN/tree/master/1704-determine-if-string-halves-are-alike) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/AshiAwasthi12/PythoN/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 ## Trie
 |  |
 | ------- |
